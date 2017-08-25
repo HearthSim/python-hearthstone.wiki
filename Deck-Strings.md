@@ -42,8 +42,7 @@ Returns:
 You can also parse deckstring as a `deckstrings.Deck()` object, which gives you access to other methods.
 ```py
 deckstring = 'AAECAZICBvIFrqsClL0C+cACws4CmdMCDEBf/gHEBuQItLsCy7wCz7wC3b4CyccCoM0Ch84CAA=='
-deck = deckstrings.Deck()
-deck.from_deckstring(deckstring)
+deck = deckstrings.Deck().from_deckstring(deckstring)
 ```
 Then you can:
 ```py
