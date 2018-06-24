@@ -8,7 +8,7 @@ Easily encode or decode a Hearthstone deckstring.
 parse_deckstring(`str`)
 ```py
 deckstring = 'AAECAZICBvIFrqsClL0C+cACws4CmdMCDEBf/gHEBuQItLsCy7wCz7wC3b4CyccCoM0Ch84CAA=='
-deckstrings.parse_deckstring(deskstring)
+deckstrings.parse_deckstring(deckstring)
 ```
 Returns:
 ```py
